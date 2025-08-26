@@ -1,0 +1,22 @@
+/* Admin styles for EPJ */
+.epj-wrap { max-width: 980px; }
+.epj-card { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+.epj-row { margin-bottom: 16px; }
+.epj-row label { font-weight: 600; display: block; margin-bottom: 6px; }
+.epj-row select[multiple] { width: 100%; min-height: 140px; }
+.epj-row input[type="number"] { width: 120px; }
+.epj-checkboxes label { margin-right: 16px; font-weight: 400; }
+.epj-grid label { display: inline-block; margin-right: 16px; font-weight: 400; }
+.epj-actions { display: flex; gap: 8px; }
+
+.epj-progress { margin-top: 12px; }
+.epj-progress.hidden { display: none; }
+.hidden { display: none !important; }
+.epj-progress-bar { position: relative; background: #eef2f7; border-radius: 6px; height: 14px; overflow: hidden; }
+.epj-progress-fill { position: absolute; top:0; left:0; height:100%; background: linear-gradient(90deg, #2a77ff, #00c2ff); width:0; transition: width .25s ease; }
+.epj-progress-info { display: flex; justify-content: space-between; margin-top: 8px; color: #4e5a68; }
+.epj-result { margin-top: 12px; }
+.epj-result.hidden { display: none; }
+
+.epj-status-text { font-weight: 600; }
+.epj-counts { font-family: ui-monospace, Menlo, Consolas, monospace; }
